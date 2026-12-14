@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="210" viewBox="0 0 410 210">
+<rect x="1" y="1" width="408" height="208" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+<rect x="24" y="24" width="40" height="40" rx="10" fill="#ddf4ff"/>
+<g transform="translate(33 33) scale(.92)" fill="none" stroke="#0969da" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5 5M9 8l-2.5 2.5L9 13M12 8l2.5 2.5L12 13"/></g>
+<text x="78" y="51" fill="#0969da" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700">Codebase RAG</text>
+<path d="M370 50L382 38M373 38h9v9" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="26" y="100" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16">Repository intelligence with code-aware</text>
+<text x="26" y="123" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16">retrieval, AI-powered Q&amp;A, and static</text>
+<text x="26" y="146" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16">security analysis.</text>
+<text x="26" y="184" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Python · FastAPI · PostgreSQL · RAG</text>
+</svg>
