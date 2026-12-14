@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="200" viewBox="0 0 840 200">
-<style>.k{animation:b 1.2s steps(1) infinite}@keyframes b{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.k{animation:none}}</style>
-<rect x="1" y="1" width="838" height="198" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
-<text x="36" y="82" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="700">Hey, I'm <tspan fill="#58a6ff">Shlok</tspan></text>
-<text x="36" y="124" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25">CS student @ VIT Vellore</text>
-<text x="36" y="162" fill="#9da7b3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21">building things that work, eventually<tspan class="k" dx="4" fill="#58a6ff">▍</tspan></text>
-<path d="M520 130H838M625 130C658 130 657 70 690 70H745C778 70 767 130 800 130" fill="none" stroke="#30363d" stroke-width="2.5"/>
-<circle cx="560" cy="130" r="7" fill="#58a6ff" stroke="#58a6ff" stroke-width="2.5"/><circle cx="625" cy="130" r="7" fill="#0d1117" stroke="#58a6ff" stroke-width="2.5"/><circle cx="690" cy="70" r="7" fill="#0d1117" stroke="#58a6ff" stroke-width="2.5"/><circle cx="745" cy="70" r="7" fill="#0d1117" stroke="#58a6ff" stroke-width="2.5"/><circle cx="800" cy="130" r="7" fill="#58a6ff" stroke="#58a6ff" stroke-width="2.5"/><circle cx="690" cy="130" r="7" fill="#0d1117" stroke="#58a6ff" stroke-width="2.5"/>
-</svg>
