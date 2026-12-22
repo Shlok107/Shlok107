@@ -3,6 +3,10 @@
 **CS student @ VIT Vellore**
 
 <p>
+  <a href="https://shloksharma.app">
+    <img src="https://img.shields.io/badge/Website-shloksharma.app-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website: shloksharma.app" />
+  </a>
+  &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/shlok-sharma7/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
